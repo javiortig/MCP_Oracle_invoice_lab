@@ -1,0 +1,4 @@
+invoice_id,po_line,billed_qty,amount_eur
+F-104,P-18/1,10,500.00
+F-105,P-19/1,6,840.00
+F-106,P-20/1,4,200.00
